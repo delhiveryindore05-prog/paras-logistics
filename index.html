@@ -1,44 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Paras Logistics - Delhivery</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #0b1f3a;
-            color: white;
-            text-align: center;
-            padding: 30px;
-        }
-        .card {
-            background: white;
-            color: #111;
-            padding: 20px;
-            border-radius: 15px;
-            max-width: 400px;
-            margin: auto;
-        }
-        h1 { color: #e30613; }
-        a {
-            display: block;
-            margin: 10px 0;
-            padding: 10px;
-            background: #e30613;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-        }
-        a:hover { background: #b30510; }
-        .footer {
-            margin-top: 15px;
-            font-style: italic;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paras Logistics - Delhivery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0b1f3a;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:420px;
+    background:#fff;
+    color:#111;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+    text-align:center;
+}
+
+h1{
+    color:#e30613;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+h2{
+    margin:10px 0;
+    font-size:28px;
+}
+
+h3{
+    font-size:15px;
+    color:#555;
+    margin-bottom:15px;
+}
+
+a{
+    display:block;
+    width:100%;
+    margin:10px 0;
+    padding:14px;
+    background:#e30613;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+a:hover{
+    background:#b30510;
+    transform:translateY(-2px);
+}
+
+.address{
+    margin-top:20px;
+    line-height:1.6;
+    font-size:15px;
+}
+
+.footer{
+    margin-top:20px;
+    color:#666;
+    font-style:italic;
+    font-size:14px;
+}
+
+/* Mobile */
+@media(max-width:480px){
+
+    .card{
+        padding:20px;
+    }
+
+    h1{
+        font-size:26px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    h3{
+        font-size:13px;
+    }
+
+    a{
+        padding:13px;
+        font-size:15px;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <div class="card">
+
     <h1>🚚 DELHIVERY</h1>
     <h3>AUTHORIZED CHANNEL PARTNER</h3>
     <h2>PARAS LOGISTICS</h2>
@@ -49,12 +123,17 @@
     <a href="https://www.instagram.com/delhiveryindore">📸 Instagram</a>
     <a href="mailto:delhiveryindore05@gmail.com">📧 Email Us</a>
 
-    <p><b>Office Address:</b><br>
-    92, Silavatpura, Biyabani Main Road,<br>
-    Near Ganesh Mandir,<br>
-    Indore, Madhya Pradesh</p>
+    <div class="address">
+        <strong>Office Address:</strong><br>
+        92, Silavatpura, Biyabani Main Road,<br>
+        Near Ganesh Mandir,<br>
+        Indore, Madhya Pradesh
+    </div>
 
-    <p class="footer">“Fast, Reliable & Trusted Logistics Solutions”</p>
+    <div class="footer">
+        “Fast, Reliable & Trusted Logistics Solutions”
+    </div>
+
 </div>
 
 </body>
